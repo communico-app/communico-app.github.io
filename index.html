@@ -91,7 +91,7 @@
   function aggiornaDataOra() {
     const adesso = new Date();
     const opzioni = { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' };
-    document.getElementById('data-ora-bangladesh').textContent = 'Aggiornato al: ' + adesso.toLocaleString('it-IT', opzioni);
+    document.getElementById('data-ora-bangladesh').textContent = adesso.toLocaleString('it-IT', opzioni);
   }
   aggiornaDataOra();
 </script>
